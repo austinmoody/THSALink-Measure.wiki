@@ -35,3 +35,9 @@ You can easily execute the CQL by opening this project and installing the CQL Pl
 ## Building Bundles
 
 After changes to the Measure, from the command line run _refresh.sh which will build the Bundle that you can use to load on your CQF Ruler.
+
+The full Bundle of THSAMeasure and all supporting Measures and ValueSets will be in a file /bundles/measure/THSAMeasure/THSAMeasure-bundle.json
+
+## Other
+
+There are other things that can happen using this project, creating documentation, publishing, etc... that I have not tapped into yet.
